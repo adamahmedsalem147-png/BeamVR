@@ -1,7 +1,7 @@
 # Yield Point
 Original soft-body driving and crash game for Meta Quest 3 (C++, OpenXR, OpenGL ES). No third-party game code or assets.
 
-**Install:** enable developer mode on the headset, connect USB, accept the prompt in the headset, then `adb install -r build/YieldPoint.apk`. It appears under Unknown Sources.
+**Install:** Use mobile VR station and Localsend
 
 **Controls:** right trigger throttle, left trigger brake then reverse, left stick steer, X handbrake, Y headlights, A mend and reset the car (or restart the test or mission), B change view, right stick click slow motion, menu button pause. Settings has a hands-on-wheel steering mode.
 
